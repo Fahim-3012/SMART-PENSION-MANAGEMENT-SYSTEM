@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+backend/SmartPension.Api/App_Data/*
+!backend/SmartPension.Api/App_Data/uploads/
+backend/SmartPension.Api/App_Data/uploads/*
+!backend/SmartPension.Api/App_Data/uploads/demo/
+
+# Node
+node_modules/
+dist/
+frontend/.env
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+public/models/
+
+# Hosting secrets
+render.env
+vercel.env
+*.env
+!frontend/.env.example
+!frontend/.env.tunnel
+
+# Local secrets (Gemini API key)
+appsettings.Local.json
+**/appsettings.Local.json

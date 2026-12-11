@@ -1,0 +1,21 @@
+﻿No,Role,Email (login),Password,Login page,Full name,Code,Phone,Account status
+1,SuperAdmin,admin@smartpension.local,Admin@12345,/admin/login,System Administrator,,,Active
+2,Admin,admin2@smartpension.local,Admin@12345,/admin/login,Farhana Rahman,,01797908056,Active
+3,Admin,admin3@smartpension.local,Admin@12345,/admin/login,Tanvir Ahmed,,01854142478,Active
+4,Agent,agent@smartpension.local,Agent@12345,/agent/login,Karim Hossain,AGT-2024-000001,01711000010,Active
+5,Agent,agent02@smartpension.local,Agent@12345,/agent/login,Rahim Siddique,AGT-2024-000002,01666296939,Active
+6,Agent,agent03@smartpension.local,Agent@12345,/agent/login,Rehana Sheikh,AGT-2024-000003,01962976995,Active
+7,Agent,agent04@smartpension.local,Agent@12345,/agent/login,Tahmina Mia,AGT-2024-000004,01591308874,Active
+8,Agent,agent05@smartpension.local,Agent@12345,/agent/login,Kamrul Haque,AGT-2024-000005,01888763736,Active
+9,Agent,agent06@smartpension.local,Agent@12345,/agent/login,Imran Haque,AGT-2024-000006,01883832711,Active
+10,Agent,agent07@smartpension.local,Agent@12345,/agent/login,Mamun Siddique,AGT-2024-000007,01569697585,Active
+11,Agent,agent08@smartpension.local,Agent@12345,/agent/login,Sumaiya Siddique,AGT-2024-000008,01844781980,Active
+12,Agent,agent09@smartpension.local,Agent@12345,/agent/login,Kamrul Biswas,AGT-2024-000009,01938412002,Active
+13,Agent,agent10@smartpension.local,Agent@12345,/agent/login,Salma Karim,AGT-2024-000010,01864423890,Active
+14,Agent,agent11@smartpension.local,Agent@12345,/agent/login,Rumana Talukder,AGT-2024-000011,01983257897,Active
+15,Agent,agent12@smartpension.local,Agent@12345,/agent/login,Abdul Kabir,AGT-2024-000012,01904537825,Suspended
+16,ClaimOfficer,officer@smartpension.local,Officer@12345,/officer/login,Nasrin Akter,CO-2024-000001,01711000020,Active
+17,ClaimOfficer,officer02@smartpension.local,Officer@12345,/officer/login,Riyad Sheikh,CO-2024-000002,01355498640,Active
+18,ClaimOfficer,officer03@smartpension.local,Officer@12345,/officer/login,Anika Chowdhury,CO-2024-000003,01694351622,Active
+19,ClaimOfficer,officer04@smartpension.local,Officer@12345,/officer/login,Nasrin Sarker,CO-2024-000004,01420320619,Active
+20,ClaimOfficer,officer05@smartpension.local,Officer@12345,/officer/login,Afroza Mia,CO-2024-000005,01987755053,Active

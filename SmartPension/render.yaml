@@ -1,0 +1,48 @@
+# Render Blueprint: deploys the .NET API (Docker) and the React frontend (static) on the free plan.
+# Render dashboard -> New + -> Blueprint -> select this repo. You will be asked for the values marked sync: false.
+# If Render gives a service a different URL (name already taken), update Cors__Origins__0,
+# Email__FrontendUrl and VITE_API_URL to the real URLs.
+services:
+  - type: web
+    name: smart-pension-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        sync: false            # TiDB connection string (see DEPLOY.md, Step 1)
+      - key: Jwt__Key
+        generateValue: true    # Render creates a random secret
+      - key: Groq__ApiKey
+        sync: false            # new key from console.groq.com
+      - key: Seed__AdminEmail
+        sync: false
+      - key: Seed__AdminPassword
+        sync: false
+      - key: Seed__DemoData
+        value: "true"
+      - key: Seed__RegistryCsv
+        value: database/DEMO_pensioner_registry_200.csv
+      - key: Otp__ShowCodeOnScreen
+        value: "true"
+      - key: Cors__Origins__0
+        value: https://smart-pension-web.onrender.com
+      - key: Email__FrontendUrl
+        value: https://smart-pension-web.onrender.com
+
+  - type: web
+    name: smart-pension-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://smart-pension-api.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
